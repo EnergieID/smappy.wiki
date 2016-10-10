@@ -11,10 +11,10 @@ Once your [smappee device](http://www.smappee.com) is installed and online conne
 
 ## 2. Get the Client Id and Client Secret 
 In order to access the REST API you need 4 things
-a) your Smappee **user name** from your Smappee app (iOS or Android)
-b) your Smappee **user password** from your Smappee app
-c) **Client Id** for identifying the origin of your API calls at the Smappee server  
-d) **Client secret** for initially getting an access token from the Smappee server via OAuth2
+- a) your Smappee **user name** from your Smappee app (iOS or Android)
+- b) your Smappee **user password** from your Smappee app
+- c) **Client Id** for identifying the origin of your API calls at the Smappee server  
+- d) **Client secret** for initially getting an access token from the Smappee server via OAuth2
 
 a) and b) are under your own control from the set-up of Smappee. Whereas c) and d) you receive by (unencrypted!) e-mail from support@smappee.com
   
@@ -33,8 +33,8 @@ Start Python3 from your shell and enter the following commands line by line. You
 
 ```python
 $ python3
->>> from smappy import Smappee
->>> s = Smappee("client id", "client secret")
+>>> import smappy
+>>> s = smappy.Smappee("client id", "client secret")
 >>> s.authenticate("user name", "user password")
 >>> service_location_id = s.get_service_locations()['serviceLocations'][0]['serviceLocationId']
 >>> print ("id: ", service_location_id)
