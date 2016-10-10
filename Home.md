@@ -1,4 +1,6 @@
-# Overview of steps
+# Getting started with Smappy - The Python API wrapper for Smappee
+
+## Overview of steps
 1. Buy and install smappee – the device to measure your gas, water and electrical power consumption
 2. Get the Client Id and Client Secret by e-mail from support@smappee.com
 3. Install Python3
