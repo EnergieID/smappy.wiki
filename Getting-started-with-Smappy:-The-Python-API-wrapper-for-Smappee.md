@@ -66,3 +66,25 @@ And now we can get data. Here is how you get data from the last week:
 {'solar': 0.0, 'consumption': 7101.0, 'alwaysOn': 17550.0, 'timestamp': 1475964000000}], 'serviceLocationId': 314} 
 ```
 Now you can start your real project…
+
+## 6. Use Pandas for your data analysis
+You can get your consumption as a Pandas Dataframe, so you can immediately start analysing your data!
+
+```python
+>>> df = s.get_consumption_dataframe(service_location_id=service_location_id, start=start, end=end, aggregation=3)
+>>> df
+                           alwaysOn  consumption  solar
+timestamp                                              
+2016-10-04 00:00:00+02:00   13153.0       7895.9    0.0
+2016-10-05 00:00:00+02:00   13248.0      10286.3    0.0
+2016-10-06 00:00:00+02:00   13248.0       6094.5    0.0
+2016-10-07 00:00:00+02:00   13248.0      10009.8    0.0
+2016-10-08 00:00:00+02:00   13478.0       9107.1    0.0
+2016-10-09 00:00:00+02:00   13824.0       6477.5    0.0
+2016-10-10 00:00:00+02:00   10965.0       3268.5    0.0
+>>> df.consumption.mean()
+7591.3714285714286
+>>> df.consumption.sum()
+53139.599999999999
+>>> 
+```
